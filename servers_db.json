@@ -1,0 +1,11 @@
+{
+  "Ethan": {
+    "cmd": "python main11.py",
+    "cwd": "",
+    "path": "/storage/emulated/0/SABBIRCODEXVPS/user_files/Ethan",
+    "auto_restart": true,
+    "restart_interval": "2h",
+    "status": "running",
+    "last_start_time": 1788528927.9955063
+  }
+}
